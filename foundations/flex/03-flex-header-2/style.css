@@ -15,6 +15,7 @@ body {
 }
 
 .profile-image {
+  flex: 0 1 auto;
   background: rebeccapurple;
   box-shadow: inset 2px 2px 4px rgba(0,0,0,.5);
   border-radius: 50%;
@@ -23,26 +24,48 @@ body {
 }
 
 .logo {
+  flex: 1 1 120;
   color: rebeccapurple;
   font-size: 32px;
   font-weight: 900;
   font-style: italic;
+  padding-right: 15px;
 }
 
 button {
+  flex: 0 1 auto;
   border: none;
   border-radius: 8px;
   background: rebeccapurple;
   color: white;
   padding: 8px 24px;
+  margin: 10px;
 }
 
 a {
+  flex: 1;
   /* this removes the line under our links */
   text-decoration: none;
   color: rebeccapurple;
 }
 
 ul {
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex: 1;
   list-style-type: none;
+  justify-items: center;
+}
+
+.header {
+  display: flex;
+  justify-items: center;
+  padding: 8px;
+}
+
+
+li {
+  padding-top: 13.5px;
 }
