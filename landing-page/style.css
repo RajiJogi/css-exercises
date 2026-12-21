@@ -7,8 +7,27 @@ body {
     color: #F9FAF8;
 }
 
+.header {
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    justify-content: space-between;
+}
+
 .header h1 {
     font-size: 24px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+    color: #F9FAF8;
+    padding: 10%;
+    margin: 10%;
 }
 
 .section-one h1 {
