@@ -49,9 +49,6 @@ a {
     padding-bottom: 50px;
 }
 
-.section-one .cards {
-    min-width: 25%;
-}
 
 .section-one h1 {
     font-size: 48px;
@@ -143,4 +140,60 @@ a {
     align-self: flex-end;
     margin-top: 0px;
 
+}
+
+/* Section Four */
+
+.section-four {
+    background-color: #3882f6;
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+    margin-left: 150px;
+    margin-right: 150px;
+
+    padding: 15px;
+
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-four h2 {
+    margin-bottom: 0px;
+    padding-left: 150px;
+    color: #E5E7EB;
+    font-weight: 500;
+}
+
+.section-four p {
+    margin-top: 0px;
+    margin-left: 150px;
+    color: #E5E7EB;
+    font-weight: 100;
+}
+
+.section-four button {
+    margin-right: 159px;
+    background-color: transparent;
+    color: #E5E7EB;
+    font: inherit;
+    border-width: 2px;
+    border-color: #E5E7EB;
+    border-style: solid;
+    border-radius: 8px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+/* Footer */
+
+.footer {
+    padding: 20px;
+    text-align: center;
+    font-weight: 100;
+    font-size: 14px;
 }
