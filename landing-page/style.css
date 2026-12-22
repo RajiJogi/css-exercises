@@ -82,11 +82,44 @@ a {
 
 }
 
+/* Section Two */
+
 .section-two {
+    padding-bottom: 20px;
+}
+
+.section-two h2 {
+    text-align: center;
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
 }
+
+.section-two div {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.section-two .item {
+    display: flex;
+    flex-direction: column;
+}
+
+.section-two img {
+    width: 166px;
+    height: 166px;
+    border: 3px;
+    border-style: solid;
+    border-color: #3882f6;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.section-two p {
+    max-width: 180px;
+}
+
+
 
 .section-three {
     background-color: #E5E7EB;
