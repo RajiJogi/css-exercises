@@ -1,33 +1,56 @@
 body {
     font-family: Roboto, Arial, Helvetica, sans-serif;
+    margin: auto;
 }
 
 .header, .section-one, .footer {
     background-color: #1F2937;
     color: #F9FAF8;
+    
+
 }
+
+/* Header */
 
 .header {
-    margin: 0%;
-    padding: 0%;
     display: flex;
     justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 40px;
 }
 
-.header h1 {
+.header p {
     font-size: 24px;
+    font-weight: 800;
 }
 
 ul {
     list-style-type: none;
     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 300px;
 }
 
 a {
     text-decoration: none;
     color: #F9FAF8;
-    padding: 10%;
-    margin: 10%;
+
+}
+
+/* Section One */
+
+.section-one {
+    display: flex;
+    justify-content: center;
+    padding-top: 15px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 50px;
+}
+
+.section-one div {
+    min-width: 25%;
 }
 
 .section-one h1 {
@@ -38,6 +61,25 @@ a {
 .section-one p {
     font-size: 18px;
     color: #E5E7EB;
+}
+
+.section-one img {
+    padding: 20px;
+    max-width: 600px;
+    object-fit: scale-down;
+}
+
+.section-one button {
+    color: #E5E7EB;
+    font: inherit;
+    background-color: #3882f6;
+    border: 0px;
+    border-radius: 8px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 20px;
+    padding-right: 20px;
+
 }
 
 .section-two {
